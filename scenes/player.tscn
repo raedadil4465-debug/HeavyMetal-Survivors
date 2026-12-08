@@ -4,13 +4,18 @@
 [ext_resource type="Texture2D" uid="uid://dpxxigim3env1" path="res://icon.svg" id="2_qhqgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pwon3"]
+size = Vector2(12, 16)
 
 [node name="Player" type="CharacterBody2D" unique_id=223304538]
 script = ExtResource("1_g2els")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1290234120]
-scale = Vector2(0.3515625, 0.2890625)
+position = Vector2(9.536743e-07, 0)
+scale = Vector2(0.10546876, 0.12890625)
 texture = ExtResource("2_qhqgy")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=522054633]
 shape = SubResource("RectangleShape2D_pwon3")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=846611255]
+zoom = Vector2(2, 2)

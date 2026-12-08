@@ -2,10 +2,15 @@
 
 [ext_resource type="Script" uid="uid://cpiiidm5obuo6" path="res://scripts/spawner.gd" id="1_2vbf6"]
 [ext_resource type="PackedScene" uid="uid://ce1h3wrhhq4ij" path="res://scenes/enemy.tscn" id="2_ik2nu"]
+[ext_resource type="Script" uid="uid://1na01mu53iag" path="res://scripts/EnemyType.gd" id="3_4wbs5"]
+[ext_resource type="Resource" uid="uid://cdkdxdm0lx6i7" path="res://resources/Mage.tres" id="4_30a77"]
+[ext_resource type="Resource" uid="uid://cacdhekuulxxq" path="res://resources/Ghost.tres" id="5_p5s3f"]
+[ext_resource type="Resource" uid="uid://cy3fpdto1ms8h" path="res://resources/EvilCat.tres" id="6_e3f8v"]
 
 [node name="Spawner" type="Node2D" unique_id=487686882]
 script = ExtResource("1_2vbf6")
 enemy = ExtResource("2_ik2nu")
+enemy_types = Array[ExtResource("3_4wbs5")]([ExtResource("4_30a77"), ExtResource("5_p5s3f"), ExtResource("6_e3f8v")])
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=69250177]
 

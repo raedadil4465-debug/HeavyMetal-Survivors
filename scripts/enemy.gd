@@ -6,4 +6,8 @@ var direction:Vector2
 
 func _physics_process(delta: float) -> void:
 	velocity = (player_Ref.position - position).normalized() *speed
-	move_and_slide()
+	move_and_collide(velocity*delta)
+var type: Enemy:
+	set(value):
+		type = value
+		$Sprite2D.texture = value.texture
