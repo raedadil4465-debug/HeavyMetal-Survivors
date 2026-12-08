@@ -1,0 +1,9 @@
+extends CharacterBody2D
+
+var speed: float =75
+var direction:Vector2
+@export var player_Ref:CharacterBody2D
+
+func _physics_process(delta: float) -> void:
+	velocity = (player_Ref.position - position).normalized() *speed
+	move_and_slide()
