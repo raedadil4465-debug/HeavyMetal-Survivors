@@ -1,12 +1,11 @@
 [gd_scene format=3 uid="uid://3wjhjxioxef1"]
 
 [ext_resource type="PackedScene" uid="uid://dpf6nviesv5lo" path="res://scenes/player.tscn" id="1_o5qli"]
-[ext_resource type="PackedScene" uid="uid://ce1h3wrhhq4ij" path="res://scenes/enemy.tscn" id="2_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://v7y2fdvoifoe" path="res://scenes/spawner.tscn" id="2_0wfyh"]
 
 [node name="Main" type="Node2D" unique_id=101441574]
 
 [node name="Player" parent="." unique_id=223304538 instance=ExtResource("1_o5qli")]
 
-[node name="Enemy" parent="." unique_id=1757767190 node_paths=PackedStringArray("player_Ref") instance=ExtResource("2_0wfyh")]
-position = Vector2(556, 252)
-player_Ref = NodePath("../Player")
+[node name="Spawner" parent="." unique_id=487686882 node_paths=PackedStringArray("player") instance=ExtResource("2_0wfyh")]
+player = NodePath("../Player")
