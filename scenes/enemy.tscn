@@ -2,21 +2,35 @@
 
 [ext_resource type="Texture2D" uid="uid://dpxxigim3env1" path="res://icon.svg" id="1_7p1mj"]
 [ext_resource type="Script" uid="uid://ddn0mhqxp6d3k" path="res://scripts/enemy.gd" id="1_md0e3"]
+[ext_resource type="Shader" uid="uid://bsciw7d25qr7b" path="res://Shaders/enemy.gdshader" id="2_4ra3w"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_pwon3"]
-size = Vector2(24, 31)
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qhqgy"]
+shader = ExtResource("2_4ra3w")
+shader_parameter/oldColorBody1 = Color(0.5450701, 0.3198791, 0.09239393, 1)
+shader_parameter/oldColorBody2 = Color(0, 0, 0, 1)
+shader_parameter/precision = 0.1
+shader_parameter/strength = 1.0
+shader_parameter/speed = 1.0
+shader_parameter/angle = 45.0
+shader_parameter/sprite_sheet_columns = 1
+shader_parameter/sprite_sheet_rows = 1
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g2els"]
+radius = 31.100643
 
 [node name="Enemy" type="CharacterBody2D" unique_id=1757767190]
+z_index = 2
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_md0e3")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=682349076]
 texture_filter = 1
+material = SubResource("ShaderMaterial_qhqgy")
 position = Vector2(-1.9073486e-06, 0.50000334)
 scale = Vector2(0.546875, 0.6328125)
 texture = ExtResource("1_7p1mj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2061189666]
 position = Vector2(0, 0.5)
-shape = SubResource("RectangleShape2D_pwon3")
+shape = SubResource("CircleShape2D_g2els")
