@@ -15,22 +15,23 @@ shader_parameter/angle = 45.0
 shader_parameter/sprite_sheet_columns = 1
 shader_parameter/sprite_sheet_rows = 1
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_g2els"]
-radius = 31.100643
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(13.5, 13.5)
 
 [node name="Enemy" type="CharacterBody2D" unique_id=1757767190]
 z_index = 2
 collision_layer = 2
 collision_mask = 2
+motion_mode = 1
 script = ExtResource("1_md0e3")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=682349076]
 texture_filter = 1
 material = SubResource("ShaderMaterial_qhqgy")
-position = Vector2(-1.9073486e-06, 0.50000334)
-scale = Vector2(0.546875, 0.6328125)
+position = Vector2(0, -1)
+scale = Vector2(0.49999997, 0.54687506)
 texture = ExtResource("1_7p1mj")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2061189666]
-position = Vector2(0, 0.5)
-shape = SubResource("CircleShape2D_g2els")
+texture_filter = 2
+shape = SubResource("RectangleShape2D_g2els")

@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b6q1t18dvox5a"]
+
+[ext_resource type="Script" uid="uid://bb5ekjsall30v" path="res://scenes/sound_wave.gd" id="1_a64uu"]
+[ext_resource type="Texture2D" uid="uid://cjra4ojf5ms5" path="res://assets/Mad Ghost/frame_0004.png" id="1_e7q6v"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pwon3"]
+radius = 6.0
+
+[node name="SoundWave" type="Area2D" unique_id=240893889]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("1_a64uu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=914442231]
+shape = SubResource("CircleShape2D_pwon3")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1784208617]
+texture_filter = 1
+scale = Vector2(0.59375, 0.59375)
+texture = ExtResource("1_e7q6v")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bdbscqkeec0bk"]
+
+[ext_resource type="Script" uid="uid://b1tssylwy52bn" path="res://guitar.gd" id="1_3bt7x"]
+[ext_resource type="PackedScene" uid="uid://b6q1t18dvox5a" path="res://scenes/sound_wave.tscn" id="2_hn8ya"]
+
+[node name="Guitar" type="Node2D" unique_id=793936560]
+script = ExtResource("1_3bt7x")
+soundwave_scene = ExtResource("2_hn8ya")
