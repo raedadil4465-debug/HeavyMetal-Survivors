@@ -1,11 +1,14 @@
 extends CharacterBody2D
+signal player_died
 var speed: float =150
+var dead: bool = false
 var health:float=100:
 	set(Value):
 		health= Value
 		%Health.value = Value
 
-var nearest_
+func _ready() -> void:
+	print(Amp.level)
 
 func _physics_process(delta: float) -> void:
 	velocity = Input.get_vector("left","right","up","down") *speed
@@ -14,7 +17,7 @@ func _physics_process(delta: float) -> void:
 
 func _on_self_damage_body_entered(body: Node2D) -> void:
 	take_damage(body.damage)
-	if health <0:
+	if health <=0:
 		_die()
 func take_damage(amount):
 	health -=amount
@@ -26,4 +29,7 @@ func _on_timer_timeout() -> void:
 	%Collision.set_deferred("disabled",false)
 
 func _die() ->void:
-	get_tree().reload_current_scene.call_deferred()
+	if dead:
+		return
+	dead = true
+	player_died.emit()

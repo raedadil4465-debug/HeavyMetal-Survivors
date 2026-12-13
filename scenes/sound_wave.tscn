@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b6q1t18dvox5a"]
 
 [ext_resource type="Script" uid="uid://bb5ekjsall30v" path="res://scenes/sound_wave.gd" id="1_a64uu"]
-[ext_resource type="Texture2D" uid="uid://cjra4ojf5ms5" path="res://assets/Mad Ghost/frame_0004.png" id="1_e7q6v"]
+[ext_resource type="Texture2D" uid="uid://cjra4ojf5ms5" path="res://frame_0004.png" id="1_e7q6v"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_pwon3"]
 radius = 6.0

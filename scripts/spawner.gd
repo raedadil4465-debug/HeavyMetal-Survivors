@@ -20,7 +20,6 @@ var second: int:
 
 func spawn(pos: Vector2):
 	var enemy_instance = enemy.instantiate()
-	
 	enemy_instance.type= enemy_types[min(minute,enemy_types.size()-1)]
 	enemy_instance.position = pos
 	enemy_instance.player_Ref = player

@@ -22,7 +22,8 @@ var type: Enemy:
 		type = value
 		$Sprite2D.texture = value.texture
 		damage=value.damage
-		health = value.health
+		health = value.health *Amp.enemy_healthMulti()
+		speed =speed *Amp.enemy_speedMulti()
 
 func take_damage(amount:float) -> void:
 	health -=amount
