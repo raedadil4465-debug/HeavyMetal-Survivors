@@ -18,3 +18,4 @@ CREDITS:
 	The rockstar/player was made by myself.
 	The shock wave projectile: https://spritepilot.com/free-game-assets/magic
 	BG music: Vespidaze Upbeat RPG battle: https://pixabay.com/music/video-games-upbeat-rpg-battle-460971/
+	Circle with a knotch: https://www.streamlinehq.com/icons/download/circle-notch--23746
